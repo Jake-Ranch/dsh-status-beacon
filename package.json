@@ -1,0 +1,46 @@
+{
+  "name": "dsh-status-beacon",
+  "version": "0.1.0",
+  "description": "Broadcast DeepSeek Harness agent status on UDP 8766 for a desktop robot.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": {
+      "default": "./index.mjs"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "lib"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "esp32",
+    "desk-robot",
+    "tiny-engineer"
+  ],
+  "author": "Jake-Ranch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jake-Ranch/dsh-status-beacon.git"
+  },
+  "homepage": "https://github.com/Jake-Ranch/dsh-status-beacon#readme",
+  "bugs": {
+    "url": "https://github.com/Jake-Ranch/dsh-status-beacon/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# dsh-status-beacon bundle: broadcast agent status on UDP 8766 for the robot.
+- insert:
+    - id: dsh-status-beacon
+      name: dsh-status-beacon
+      config:
+        udpPort: 8766
+        intervalMs: 1000
+        pollMs: 250
+        sleepAfterMinutes: 10
